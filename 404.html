@@ -1,1 +1,172 @@
-<html><head><meta name="robots" content="noindex"><title>Tilda</title><script src="/js/mailto-fallback.js"></script></head><body style="background-color:#eee;"><table style="width:100%; height:100%;"><tr><td style="vertical-align: middle; text-align: center;"><a href="https://tilda.cc"><img src="//tilda.ws/img/logo404.png" border="0" alt="Tilda" /></a></td></tr></table></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>404 — VOIC</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; }
+  body {
+    background: #1f1f1f;
+    color: #ffffff;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+  }
+  .wrap {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 24px;
+    text-align: center;
+    position: relative;
+  }
+  .logo {
+    position: absolute;
+    top: 32px;
+    left: 32px;
+    font-weight: 900;
+    font-size: 22px;
+    letter-spacing: 0.04em;
+    color: #ffffff;
+    text-decoration: none;
+  }
+  .logo:hover { color: #dcfe7a; }
+  .glitch {
+    font-weight: 900;
+    font-size: clamp(96px, 22vw, 280px);
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    color: #dcfe7a;
+    margin: 0;
+    position: relative;
+    user-select: none;
+  }
+  .glitch::before,
+  .glitch::after {
+    content: '404';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .glitch::before {
+    color: #ff3b3b;
+    transform: translate(-3px, 0);
+    clip-path: polygon(0 0, 100% 0, 100% 45%, 0 45%);
+    animation: glitchA 3.6s infinite steps(1, end);
+  }
+  .glitch::after {
+    color: #3bf0ff;
+    transform: translate(3px, 0);
+    clip-path: polygon(0 55%, 100% 55%, 100% 100%, 0 100%);
+    animation: glitchB 3.6s infinite steps(1, end);
+  }
+  @keyframes glitchA {
+    0%, 92%, 100% { transform: translate(-3px, 0); opacity: 0.85; }
+    93% { transform: translate(-8px, 2px); opacity: 1; }
+    95% { transform: translate(2px, -3px); opacity: 0.5; }
+    97% { transform: translate(-5px, 1px); opacity: 0.9; }
+  }
+  @keyframes glitchB {
+    0%, 90%, 100% { transform: translate(3px, 0); opacity: 0.85; }
+    91% { transform: translate(7px, -2px); opacity: 1; }
+    94% { transform: translate(-3px, 3px); opacity: 0.5; }
+    96% { transform: translate(5px, -1px); opacity: 0.9; }
+  }
+  h1 {
+    font-weight: 700;
+    font-size: clamp(20px, 3vw, 28px);
+    margin: 24px 0 8px;
+    letter-spacing: -0.01em;
+  }
+  p {
+    font-weight: 400;
+    font-size: clamp(14px, 1.4vw, 16px);
+    color: rgba(255,255,255,0.65);
+    margin: 0 0 32px;
+    max-width: 480px;
+    line-height: 1.5;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    border-radius: 999px;
+    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    border: 1px solid transparent;
+  }
+  .btn-primary {
+    background: #dcfe7a;
+    color: #1f1f1f;
+  }
+  .btn-primary:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+  }
+  .btn-secondary {
+    background: transparent;
+    color: #ffffff;
+    border-color: rgba(255,255,255,0.25);
+  }
+  .btn-secondary:hover {
+    border-color: #dcfe7a;
+    color: #dcfe7a;
+    transform: translateY(-2px);
+  }
+  .grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(220, 254, 122, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(220, 254, 122, 0.04) 1px, transparent 1px);
+    background-size: 64px 64px;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .content { position: relative; z-index: 1; }
+  @media (max-width: 600px) {
+    .logo { top: 20px; left: 20px; font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a href="/" class="logo">VOIC</a>
+    <div class="grid"></div>
+    <div class="content">
+      <div class="glitch" aria-hidden="true">404</div>
+      <h1>Lost in the immersive void</h1>
+      <p>This page doesn't exist — or never did. Try the homepage, or pick a project below.</p>
+      <div class="actions">
+        <a href="/" class="btn btn-primary">Home</a>
+        <a href="/projects/" class="btn btn-secondary">Projects</a>
+        <a href="/ru" class="btn btn-secondary">Русская версия</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
