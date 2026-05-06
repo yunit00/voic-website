@@ -1,0 +1,3 @@
+Site migrated from Tilda to GitHub Pages on 2026-05-06.
+Repo: https://github.com/yunit00/voic-website
+If you can read this — you are on GitHub Pages.
